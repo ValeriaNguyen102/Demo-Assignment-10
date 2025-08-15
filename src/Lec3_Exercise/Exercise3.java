@@ -1,0 +1,15 @@
+package Lec3_Exercise;
+import java.util.Scanner;
+public class Exercise3 {
+    public static void main(String args[]) {
+        Scanner scanner = new Scanner(System.in);
+        
+        System.out.print("Enter the first int: ");
+        int num1 = scanner.nextInt();
+        
+        System.out.print("Enter the second int: ");
+        int num2 = scanner.nextInt();
+        
+        System.out.print("The sum of " + num1 + " and " + num2 + " : " + (num1+num2));
+    }
+}
